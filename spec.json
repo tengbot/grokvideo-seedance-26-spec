@@ -1,0 +1,35 @@
+{
+  "tool": "Seedance 2.6 AI Video Generator \u2014 Flash & Pro | Grok Video",
+  "url": "https://grokvideo.app/seedance-2-6",
+  "free_preview": "1 daily free 1K keyframe preview (0 credits, no login); paid-only video generation",
+  "tiers": {
+    "flash_credits": {
+      "5s_720p": 30,
+      "max_15s_1080p": 180
+    },
+    "pro_credits": {
+      "5s_720p": 75,
+      "max_15s_1080p": 540
+    }
+  },
+  "durations_sec": [
+    5,
+    10,
+    15
+  ],
+  "resolutions": [
+    "720p HD",
+    "1080p Full HD"
+  ],
+  "audio": "Native synchronized audio (SFX, foley, room tone)",
+  "aspect_ratios": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:3",
+    "3:4",
+    "21:9"
+  ],
+  "max_reference_frames": 2,
+  "pricing": "One-time packs from $4.90 (45 cr) / $9.90 Starter (180 cr, never expires, no sub) / $49.90 (1,050 cr); optional $19.90/mo Pro; 100% auto-refund on failure"
+}
